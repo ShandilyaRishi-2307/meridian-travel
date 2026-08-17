@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destinations | Meridian &amp; Co.</title>
+<meta name="description" content="Browse 38 specialist-planned travel destinations across Asia, Europe, the Americas, and Africa.">
+<meta property="og:title" content="Destinations | Meridian &amp; Co.">
+<meta property="og:description" content="Browse 38 specialist-planned travel destinations across Asia, Europe, the Americas, and Africa.">
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="announce-bar">Free trip planning consultations this month — <a href="contact.html">book a call with a specialist</a></div>
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M2 14c4-3 8-3 12 0s8 3 12 0" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round"/>
+  <circle cx="6" cy="12.4" r="1.6" fill="currentColor"/>
+  <circle cx="22" cy="15.6" r="1.6" fill="currentColor"/>
+</svg> Meridian &amp; Co.</a>
+    <nav class="nav-primary" aria-label="Primary">
+      <a href="destinations.html" class="active">Destinations</a>
+      <a href="tours.html">Tours</a>
+      <a href="packages.html">Packages</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Search the site" onclick="window.location.href='tours.html'">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+      <a class="icon-btn" href="dashboard.html" aria-label="Saved trips and wishlist">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6c-1.9-1.7-4.9-1.5-6.6.4L12 7.3l-2.2-2.3c-1.7-1.9-4.7-2.1-6.6-.4-2 1.8-2.1 5-.2 7L12 20l9-8.4c1.9-2 1.8-5.2-.2-7Z"/></svg>
+      </a>
+      <a class="btn btn-secondary btn-sm" href="dashboard.html">Sign in</a>
+      <button class="icon-btn hamburger" aria-label="Open menu" aria-expanded="false" onclick="document.querySelector('.mobile-nav').classList.add('open');document.body.style.overflow='hidden'">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="mobile-nav" role="dialog" aria-modal="true" aria-label="Site menu">
+  <div class="mobile-nav-top">
+    <a href="index.html" class="logo" style="color:#fff"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M2 14c4-3 8-3 12 0s8 3 12 0" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round"/>
+  <circle cx="6" cy="12.4" r="1.6" fill="currentColor"/>
+  <circle cx="22" cy="15.6" r="1.6" fill="currentColor"/>
+</svg> Meridian</a>
+    <button class="close-btn" aria-label="Close menu">&times;</button>
+  </div>
+  <a href="destinations.html">Destinations</a>
+      <a href="tours.html">Tours</a>
+      <a href="packages.html">Packages</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+  <a href="dashboard.html">Sign in</a>
+</div>
+<main id="main">
+
+<div class="container" style="padding-top:36px;">
+  <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Destinations</span></div>
+  <div class="section-head">
+    <p class="eyebrow">38 countries, one specialist per region</p>
+    <h1>Destinations</h1>
+    <p>Every destination below has a Meridian specialist who has spent meaningful time there \u2014 not just read the guidebook.</p>
+  </div>
+
+  <div class="filter-bar" data-filter-root>
+    <div class="filter-chip-select">
+      <label for="f-region" class="visually-hidden">Region</label>
+      <select id="f-region" data-filter-key="region">
+        <option value="">All regions</option>
+        <option value="asia">Asia</option>
+        <option value="europe">Europe</option>
+        <option value="americas">Americas</option>
+        <option value="africa">Africa</option>
+      </select>
+    </div>
+    <div class="filter-chip-select">
+      <label for="f-style" class="visually-hidden">Travel style</label>
+      <select id="f-style" data-filter-key="style">
+        <option value="">Any travel style</option>
+        <option value="adventure">Adventure</option>
+        <option value="family">Family</option>
+        <option value="honeymoon">Honeymoon</option>
+        <option value="cultural">Cultural</option>
+        <option value="beach">Beach</option>
+        <option value="wildlife">Wildlife</option>
+      </select>
+    </div>
+    <div class="filter-chip-select">
+      <label for="f-budget" class="visually-hidden">Budget</label>
+      <select id="f-budget" data-filter-key="budget">
+        <option value="">Any budget</option>
+        <option value="value">Budget-friendly</option>
+        <option value="mid">Mid-range</option>
+        <option value="lux">Luxury</option>
+      </select>
+    </div>
+    <div class="filter-chip-select" style="flex:1;min-width:220px;">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <label for="f-search" class="visually-hidden">Search destinations</label>
+      <input id="f-search" data-filter-search type="text" placeholder="Search by name or country" style="border:none;outline:none;flex:1;font-size:.86rem;">
+    </div>
+    <button type="button" class="btn btn-ghost btn-sm" data-clear-filters style="display:none;">Clear all</button>
+  </div>
+
+  <div class="active-filters" data-active-filters></div>
+
+  <div class="results-row">
+    <span class="results-count" data-results-count>8 results</span>
+  </div>
+
+  <div class="grid grid-4" data-card-grid>
+    <a href="destination-kyoto.html" class="ticket dest-card" data-card data-name="Kyoto Japan" data-region="asia" data-style="cultural" data-budget="mid" data-duration="short" data-price="3450">
+  <div class="media">
+    <img src="https://picsum.photos/seed/kyoto-temple-1/900/700" alt="Kyoto, Japan" loading="lazy" width="900" height="700">
+    <span class="price-chip">From $3,450</span>
+  </div>
+  <div class="body">
+    <div class="loc">Japan</div>
+    <h3>Kyoto</h3>
+    <p class="desc">Machiya lanes, moss temples, and kaiseki dinners in Japan's former capital.</p>
+    <span class="btn-link">Explore Kyoto</span>
+  </div>
+</a>
+<a href="destination-santorini.html" class="ticket dest-card" data-card data-name="Santorini Greece" data-region="europe" data-style="beach" data-budget="lux" data-duration="short" data-price="2890">
+  <div class="media">
+    <img src="https://picsum.photos/seed/santorini-cliff-1/900/700" alt="Santorini, Greece" loading="lazy" width="900" height="700">
+    <span class="price-chip">From $2,890</span>
+  </div>
+  <div class="body">
+    <div class="loc">Greece</div>
+    <h3>Santorini</h3>
+    <p class="desc">Whitewashed villages over the caldera, sunset sails, and volcanic-soil wine.</p>
+    <span class="btn-link">Explore Santorini</span>
+  </div>
+</a>
+<a href="destination-patagonia.html" class="ticket dest-card" data-card data-name="Patagonia Chile" data-region="americas" data-style="adventure" data-budget="lux" data-duration="long" data-price="4200">
+  <div class="media">
+    <img src="https://picsum.photos/seed/patagonia-peaks-1/900/700" alt="Patagonia, Chile" loading="lazy" width="900" height="700">
+    <span class="price-chip">From $4,200</span>
+  </div>
+  <div class="body">
+    <div class="loc">Chile</div>
+    <h3>Patagonia</h3>
+    <p class="desc">Granite towers, glacial lakes, and multi-day treks at the edge of the map.</p>
+    <span class="btn-link">Explore Patagonia</span>
+  </div>
+</a>
+<a href="destination-marrakech.html" class="ticket dest-card" data-card data-name="Marrakech Morocco" data-region="africa" data-style="cultural" data-budget="value" data-duration="medium" data-price="2150">
+  <div class="media">
+    <img src="https://picsum.photos/seed/marrakech-souk-1/900/700" alt="Marrakech, Morocco" loading="lazy" width="900" height="700">
+    <span class="price-chip">From $2,150</span>
+  </div>
+  <div class="body">
+    <div class="loc">Morocco</div>
+    <h3>Marrakech</h3>
+    <p class="desc">Souks, riads, and a Sahara detour under more stars than you've ever seen.</p>
+    <span class="btn-link">Explore Marrakech</span>
+  </div>
+</a>
+<a href="destination-banff.html" class="ticket dest-card" data-card data-name="Banff Canada" data-region="americas" data-style="family" data-budget="mid" data-duration="short" data-price="2680">
+  <div class="media">
+    <img src="https://picsum.photos/seed/banff-lake-1/900/700" alt="Banff, Canada" loading="lazy" width="900" height="700">
+    <span class="price-chip">From $2,680</span>
+  </div>
+  <div class="body">
+    <div class="loc">Canada</div>
+    <h3>Banff</h3>
+    <p class="desc">Turquoise lakes, ice-capped peaks, and easy wildlife spotting for the whole family.</p>
+    <span class="btn-link">Explore Banff</span>
+  </div>
+</a>
+<a href="destination-bali.html" class="ticket dest-card" data-card data-name="Bali Indonesia" data-region="asia" data-style="honeymoon" data-budget="value" data-duration="medium" data-price="2340">
+  <div class="media">
+    <img src="https://picsum.photos/seed/bali-terrace-1/900/700" alt="Bali, Indonesia" loading="lazy" width="900" height="700">
+    <span class="price-chip">From $2,340</span>
+  </div>
+  <div class="body">
+    <div class="loc">Indonesia</div>
+    <h3>Bali</h3>
+    <p class="desc">Rice-terrace sunrises, cliffside pools, and unhurried mornings by the water.</p>
+    <span class="btn-link">Explore Bali</span>
+  </div>
+</a>
+<a href="destination-amalfi.html" class="ticket dest-card" data-card data-name="Amalfi Coast Italy" data-region="europe" data-style="honeymoon" data-budget="lux" data-duration="short" data-price="3980">
+  <div class="media">
+    <img src="https://picsum.photos/seed/amalfi-coast-1/900/700" alt="Amalfi Coast, Italy" loading="lazy" width="900" height="700">
+    <span class="price-chip">From $3,980</span>
+  </div>
+  <div class="body">
+    <div class="loc">Italy</div>
+    <h3>Amalfi Coast</h3>
+    <p class="desc">Lemon groves, cliffside piazzas, and slow dinners over the Tyrrhenian Sea.</p>
+    <span class="btn-link">Explore Amalfi Coast</span>
+  </div>
+</a>
+<a href="destination-serengeti.html" class="ticket dest-card" data-card data-name="Serengeti Tanzania" data-region="africa" data-style="wildlife" data-budget="lux" data-duration="medium" data-price="5600">
+  <div class="media">
+    <img src="https://picsum.photos/seed/serengeti-plain-1/900/700" alt="Serengeti, Tanzania" loading="lazy" width="900" height="700">
+    <span class="price-chip">From $5,600</span>
+  </div>
+  <div class="body">
+    <div class="loc">Tanzania</div>
+    <h3>Serengeti</h3>
+    <p class="desc">Endless plains, big-cat sightings, and front-row seats to the great migration.</p>
+    <span class="btn-link">Explore Serengeti</span>
+  </div>
+</a>
+  </div>
+
+  <div class="text-center" style="padding:60px 0;" data-empty-state hidden>
+    <h3>No destinations match those filters</h3>
+    <p>Try clearing a filter, or tell us what you're picturing and we'll suggest a fit.</p>
+    <a href="inquiry.html" class="btn btn-secondary">Describe your ideal trip</a>
+  </div>
+</div>
+
+<section class="section section--sand" style="margin-top:70px;">
+  <div class="container text-center">
+    <h2>Not seeing your destination?</h2>
+    <p style="max-width:480px;margin:0 auto 24px;">We plan trips well beyond this shortlist \u2014 this is just where we're sending the most travelers this season.</p>
+    <a href="inquiry.html" class="btn btn-primary">Request a custom destination</a>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M2 14c4-3 8-3 12 0s8 3 12 0" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round"/>
+  <circle cx="6" cy="12.4" r="1.6" fill="currentColor"/>
+  <circle cx="22" cy="15.6" r="1.6" fill="currentColor"/>
+</svg> Meridian &amp; Co.</a>
+        <p>Independent trip design for travelers who'd rather go deep on fewer places than skim the surface of many.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Meridian on Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Meridian on X"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+          <a href="#" aria-label="Meridian on YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="m10 9.5 5 2.5-5 2.5Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="tours.html">Guided tours</a></li>
+          <li><a href="packages.html">Trip packages</a></li>
+          <li><a href="reviews.html">Traveler reviews</a></li>
+          <li><a href="blog.html">Journal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Meridian</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+          <li><a href="inquiry.html">Plan a custom trip</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="faq.html">Booking help</a></li>
+          <li><a href="legal-cancellation.html">Cancellations &amp; refunds</a></li>
+          <li><a href="legal-terms.html">Booking terms</a></li>
+          <li><a href="dashboard.html">Manage my trip</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Talk to us</h4>
+        <ul>
+          <li><a href="tel:+18005550142">+1 (800) 555-0142</a></li>
+          <li><a href="mailto:hello@meridianandco.com">hello@meridianandco.com</a></li>
+          <li>Mon–Fri, 8am–7pm ET</li>
+          <li>148 Harbor Row, Boston, MA</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Meridian &amp; Co. Travel LLC. All rights reserved.</span>
+      <span>
+        <a href="legal-privacy.html">Privacy</a> &nbsp;&middot;&nbsp;
+        <a href="legal-terms.html">Terms</a> &nbsp;&middot;&nbsp;
+        <a href="legal-cancellation.html">Cancellation policy</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

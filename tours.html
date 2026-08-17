@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guided Tours | Meridian &amp; Co.</title>
+<meta name="description" content="Browse specialist-led guided tours with fixed departures across Asia, Europe, the Americas, and Africa.">
+<meta property="og:title" content="Guided Tours | Meridian &amp; Co.">
+<meta property="og:description" content="Browse specialist-led guided tours with fixed departures across Asia, Europe, the Americas, and Africa.">
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="announce-bar">Free trip planning consultations this month — <a href="contact.html">book a call with a specialist</a></div>
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M2 14c4-3 8-3 12 0s8 3 12 0" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round"/>
+  <circle cx="6" cy="12.4" r="1.6" fill="currentColor"/>
+  <circle cx="22" cy="15.6" r="1.6" fill="currentColor"/>
+</svg> Meridian &amp; Co.</a>
+    <nav class="nav-primary" aria-label="Primary">
+      <a href="destinations.html">Destinations</a>
+      <a href="tours.html" class="active">Tours</a>
+      <a href="packages.html">Packages</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Search the site" onclick="window.location.href='tours.html'">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+      <a class="icon-btn" href="dashboard.html" aria-label="Saved trips and wishlist">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6c-1.9-1.7-4.9-1.5-6.6.4L12 7.3l-2.2-2.3c-1.7-1.9-4.7-2.1-6.6-.4-2 1.8-2.1 5-.2 7L12 20l9-8.4c1.9-2 1.8-5.2-.2-7Z"/></svg>
+      </a>
+      <a class="btn btn-secondary btn-sm" href="dashboard.html">Sign in</a>
+      <button class="icon-btn hamburger" aria-label="Open menu" aria-expanded="false" onclick="document.querySelector('.mobile-nav').classList.add('open');document.body.style.overflow='hidden'">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="mobile-nav" role="dialog" aria-modal="true" aria-label="Site menu">
+  <div class="mobile-nav-top">
+    <a href="index.html" class="logo" style="color:#fff"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M2 14c4-3 8-3 12 0s8 3 12 0" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round"/>
+  <circle cx="6" cy="12.4" r="1.6" fill="currentColor"/>
+  <circle cx="22" cy="15.6" r="1.6" fill="currentColor"/>
+</svg> Meridian</a>
+    <button class="close-btn" aria-label="Close menu">&times;</button>
+  </div>
+  <a href="destinations.html">Destinations</a>
+      <a href="tours.html">Tours</a>
+      <a href="packages.html">Packages</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+  <a href="dashboard.html">Sign in</a>
+</div>
+<main id="main">
+
+<div class="container" style="padding-top:36px;">
+  <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Tours</span></div>
+  <div class="section-head">
+    <p class="eyebrow">8 guided departures</p>
+    <h1>Guided tours</h1>
+    <p>Fully planned, specialist-led itineraries with fixed departures and small groups. Every trip below can also be customized.</p>
+  </div>
+
+  <div class="filter-bar" data-filter-root>
+    <div class="filter-chip-select">
+      <label for="t-region" class="visually-hidden">Region</label>
+      <select id="t-region" data-filter-key="region">
+        <option value="">All regions</option>
+        <option value="asia">Asia</option><option value="europe">Europe</option>
+        <option value="americas">Americas</option><option value="africa">Africa</option>
+      </select>
+    </div>
+    <div class="filter-chip-select">
+      <label for="t-style" class="visually-hidden">Style</label>
+      <select id="t-style" data-filter-key="style">
+        <option value="">Any style</option>
+        <option value="adventure">Adventure</option><option value="family">Family</option>
+        <option value="honeymoon">Honeymoon</option><option value="cultural">Cultural</option>
+        <option value="beach">Beach</option><option value="wildlife">Wildlife</option>
+      </select>
+    </div>
+    <div class="filter-chip-select">
+      <label for="t-duration" class="visually-hidden">Duration</label>
+      <select id="t-duration" data-filter-key="duration">
+        <option value="">Any duration</option>
+        <option value="short">Up to 6 nights</option>
+        <option value="medium">7–10 nights</option>
+        <option value="long">11+ nights</option>
+      </select>
+    </div>
+    <div class="filter-chip-select">
+      <label for="t-difficulty" class="visually-hidden">Difficulty</label>
+      <select id="t-difficulty" data-filter-key="difficulty">
+        <option value="">Any difficulty</option>
+        <option value="easy">Easy pace</option>
+        <option value="moderate">Moderate</option>
+        <option value="challenging">Challenging</option>
+      </select>
+    </div>
+    <div class="filter-chip-select" style="flex:1;min-width:200px;">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <label for="t-search" class="visually-hidden">Search tours</label>
+      <input id="t-search" data-filter-search type="text" placeholder="Search tours or destinations" style="border:none;outline:none;flex:1;font-size:.86rem;">
+    </div>
+    <button type="button" class="btn btn-ghost btn-sm" data-clear-filters style="display:none;">Clear all</button>
+  </div>
+
+  <div class="active-filters" data-active-filters></div>
+
+  <div class="results-row">
+    <span class="results-count" data-results-count>8 results</span>
+    <div class="filter-chip-select">
+      <label for="t-sort" class="visually-hidden">Sort</label>
+      <select id="t-sort" class="sort-select" data-sort>
+        <option value="relevance">Sort: Relevance</option>
+        <option value="price-asc">Price: Low to high</option>
+        <option value="price-desc">Price: High to low</option>
+        <option value="rating">Highest rated</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="grid grid-3" data-card-grid style="position:relative;">
+    <div class="ticket tour-card" data-card data-name="Kyoto Culture & Cuisine Kyoto, Japan" data-region="asia" data-style="cultural" data-budget="mid" data-duration="short" data-difficulty="easy" data-price="3450" data-rating="4.9">
+  <a href="tour-kyoto-culture-cuisine.html" style="display:contents;">
+  <div class="media">
+    <img src="https://picsum.photos/seed/kyoto-temple-2/900/700" alt="Kyoto Culture & Cuisine" loading="lazy" width="900" height="560">
+    <div class="card-badges"><span class="badge badge-gold">Best Seller</span></div>
+  </div>
+  </a>
+  <button class="wishlist-btn" style="position:absolute;margin-top:-234px;margin-left:calc(100% - 52px);" aria-pressed="false" aria-label="Save Kyoto Culture & Cuisine to wishlist">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6c-1.9-1.7-4.9-1.5-6.6.4L12 7.3l-2.2-2.3c-1.7-1.9-4.7-2.1-6.6-.4-2 1.8-2.1 5-.2 7L12 20l9-8.4c1.9-2 1.8-5.2-.2-7Z"/></svg>
+  </button>
+  <div class="body">
+    <div class="meta-row">
+      <span>8 days</span><span>&middot;</span><span>Kyoto, Japan</span>
+      <span class="rating">&#9733; 4.9 <span style="color:var(--muted);font-weight:400;">(212)</span></span>
+    </div>
+    <a href="tour-kyoto-culture-cuisine.html"><h3>Kyoto Culture & Cuisine</h3></a>
+    <p class="summary">A slow, food-forward week through temples, tea houses, and family-run kitchens.</p>
+    <div class="foot">
+      <div class="price">$3,450 <span>per person</span></div>
+      <a href="tour-kyoto-culture-cuisine.html" class="btn btn-ghost btn-sm">View trip</a>
+    </div>
+  </div>
+</div>
+<div class="ticket tour-card" data-card data-name="Santorini & the Cyclades Sail Santorini, Greece" data-region="europe" data-style="beach" data-budget="lux" data-duration="short" data-difficulty="easy" data-price="2890" data-rating="4.8">
+  <a href="tour-santorini-cyclades-sail.html" style="display:contents;">
+  <div class="media">
+    <img src="https://picsum.photos/seed/santorini-cliff-2/900/700" alt="Santorini & the Cyclades Sail" loading="lazy" width="900" height="560">
+    <div class="card-badges"><span class="badge badge-gold">Luxury</span></div>
+  </div>
+  </a>
+  <button class="wishlist-btn" style="position:absolute;margin-top:-234px;margin-left:calc(100% - 52px);" aria-pressed="false" aria-label="Save Santorini & the Cyclades Sail to wishlist">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6c-1.9-1.7-4.9-1.5-6.6.4L12 7.3l-2.2-2.3c-1.7-1.9-4.7-2.1-6.6-.4-2 1.8-2.1 5-.2 7L12 20l9-8.4c1.9-2 1.8-5.2-.2-7Z"/></svg>
+  </button>
+  <div class="body">
+    <div class="meta-row">
+      <span>6 days</span><span>&middot;</span><span>Santorini, Greece</span>
+      <span class="rating">&#9733; 4.8 <span style="color:var(--muted);font-weight:400;">(164)</span></span>
+    </div>
+    <a href="tour-santorini-cyclades-sail.html"><h3>Santorini & the Cyclades Sail</h3></a>
+    <p class="summary">Island-hop by private catamaran with sunset moorings and caldera-view stays.</p>
+    <div class="foot">
+      <div class="price">$2,890 <span>per person</span></div>
+      <a href="tour-santorini-cyclades-sail.html" class="btn btn-ghost btn-sm">View trip</a>
+    </div>
+  </div>
+</div>
+<div class="ticket tour-card" data-card data-name="Patagonia Trekking Expedition Torres del Paine, Chile" data-region="americas" data-style="adventure" data-budget="lux" data-duration="long" data-difficulty="challenging" data-price="4200" data-rating="4.9">
+  <a href="tour-patagonia-trekking-expedition.html" style="display:contents;">
+  <div class="media">
+    <img src="https://picsum.photos/seed/patagonia-peaks-2/900/700" alt="Patagonia Trekking Expedition" loading="lazy" width="900" height="560">
+    <div class="card-badges"><span class="badge badge-gold">Adventure</span></div>
+  </div>
+  </a>
+  <button class="wishlist-btn" style="position:absolute;margin-top:-234px;margin-left:calc(100% - 52px);" aria-pressed="false" aria-label="Save Patagonia Trekking Expedition to wishlist">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6c-1.9-1.7-4.9-1.5-6.6.4L12 7.3l-2.2-2.3c-1.7-1.9-4.7-2.1-6.6-.4-2 1.8-2.1 5-.2 7L12 20l9-8.4c1.9-2 1.8-5.2-.2-7Z"/></svg>
+  </button>
+  <div class="body">
+    <div class="meta-row">
+      <span>10 days</span><span>&middot;</span><span>Torres del Paine, Chile</span>
+      <span class="rating">&#9733; 4.9 <span style="color:var(--muted);font-weight:400;">(98)</span></span>
+    </div>
+    <a href="tour-patagonia-trekking-expedition.html"><h3>Patagonia Trekking Expedition</h3></a>
+    <p class="summary">A supported multi-day trek through the W-circuit with expert mountain guides.</p>
+    <div class="foot">
+      <div class="price">$4,200 <span>per person</span></div>
+      <a href="tour-patagonia-trekking-expedition.html" class="btn btn-ghost btn-sm">View trip</a>
+    </div>
+  </div>
+</div>
+<div class="ticket tour-card" data-card data-name="Marrakech to the Sahara Marrakech, Morocco" data-region="africa" data-style="cultural" data-budget="value" data-duration="medium" data-difficulty="moderate" data-price="2150" data-rating="4.7">
+  <a href="tour-marrakech-to-the-sahara.html" style="display:contents;">
+  <div class="media">
+    <img src="https://picsum.photos/seed/marrakech-souk-2/900/700" alt="Marrakech to the Sahara" loading="lazy" width="900" height="560">
+    <div class="card-badges"><span class="badge badge-gold">Great Value</span></div>
+  </div>
+  </a>
+  <button class="wishlist-btn" style="position:absolute;margin-top:-234px;margin-left:calc(100% - 52px);" aria-pressed="false" aria-label="Save Marrakech to the Sahara to wishlist">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6c-1.9-1.7-4.9-1.5-6.6.4L12 7.3l-2.2-2.3c-1.7-1.9-4.7-2.1-6.6-.4-2 1.8-2.1 5-.2 7L12 20l9-8.4c1.9-2 1.8-5.2-.2-7Z"/></svg>
+  </button>
+  <div class="body">
+    <div class="meta-row">
+      <span>7 days</span><span>&middot;</span><span>Marrakech, Morocco</span>
+      <span class="rating">&#9733; 4.7 <span style="color:var(--muted);font-weight:400;">(181)</span></span>
+    </div>
+    <a href="tour-marrakech-to-the-sahara.html"><h3>Marrakech to the Sahara</h3></a>
+    <p class="summary">From medina alleyways to dune camps, with a Berber family dinner along the way.</p>
+    <div class="foot">
+      <div class="price">$2,150 <span>per person</span></div>
+      <a href="tour-marrakech-to-the-sahara.html" class="btn btn-ghost btn-sm">View trip</a>
+    </div>
+  </div>
+</div>
+<div class="ticket tour-card" data-card data-name="Banff Rockies Family Adventure Banff, Canada" data-region="americas" data-style="family" data-budget="mid" data-duration="short" data-difficulty="easy" data-price="2680" data-rating="4.8">
+  <a href="tour-banff-rockies-family-adventure.html" style="display:contents;">
+  <div class="media">
+    <img src="https://picsum.photos/seed/banff-lake-2/900/700" alt="Banff Rockies Family Adventure" loading="lazy" width="900" height="560">
+    <div class="card-badges"><span class="badge badge-gold">Family Favorite</span></div>
+  </div>
+  </a>
+  <button class="wishlist-btn" style="position:absolute;margin-top:-234px;margin-left:calc(100% - 52px);" aria-pressed="false" aria-label="Save Banff Rockies Family Adventure to wishlist">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6c-1.9-1.7-4.9-1.5-6.6.4L12 7.3l-2.2-2.3c-1.7-1.9-4.7-2.1-6.6-.4-2 1.8-2.1 5-.2 7L12 20l9-8.4c1.9-2 1.8-5.2-.2-7Z"/></svg>
+  </button>
+  <div class="body">
+    <div class="meta-row">
+      <span>6 days</span><span>&middot;</span><span>Banff, Canada</span>
+      <span class="rating">&#9733; 4.8 <span style="color:var(--muted);font-weight:400;">(140)</span></span>
+    </div>
+    <a href="tour-banff-rockies-family-adventure.html"><h3>Banff Rockies Family Adventure</h3></a>
+    <p class="summary">Easy trails, canoe mornings, and wildlife drives paced for kids and grandparents alike.</p>
+    <div class="foot">
+      <div class="price">$2,680 <span>per person</span></div>
+      <a href="tour-banff-rockies-family-adventure.html" class="btn btn-ghost btn-sm">View trip</a>
+    </div>
+  </div>
+</div>
+<div class="ticket tour-card" data-card data-name="Bali Wellness & Rice Terraces Ubud, Bali" data-region="asia" data-style="honeymoon" data-budget="value" data-duration="medium" data-difficulty="easy" data-price="2340" data-rating="4.7">
+  <a href="tour-bali-wellness-rice-terraces.html" style="display:contents;">
+  <div class="media">
+    <img src="https://picsum.photos/seed/bali-terrace-2/900/700" alt="Bali Wellness & Rice Terraces" loading="lazy" width="900" height="560">
+    <div class="card-badges"><span class="badge badge-gold">New</span></div>
+  </div>
+  </a>
+  <button class="wishlist-btn" style="position:absolute;margin-top:-234px;margin-left:calc(100% - 52px);" aria-pressed="false" aria-label="Save Bali Wellness & Rice Terraces to wishlist">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6c-1.9-1.7-4.9-1.5-6.6.4L12 7.3l-2.2-2.3c-1.7-1.9-4.7-2.1-6.6-.4-2 1.8-2.1 5-.2 7L12 20l9-8.4c1.9-2 1.8-5.2-.2-7Z"/></svg>
+  </button>
+  <div class="body">
+    <div class="meta-row">
+      <span>7 days</span><span>&middot;</span><span>Ubud, Bali</span>
+      <span class="rating">&#9733; 4.7 <span style="color:var(--muted);font-weight:400;">(205)</span></span>
+    </div>
+    <a href="tour-bali-wellness-rice-terraces.html"><h3>Bali Wellness & Rice Terraces</h3></a>
+    <p class="summary">Yoga at sunrise, rice-terrace treks, and a private villa built for two.</p>
+    <div class="foot">
+      <div class="price">$2,340 <span>per person</span></div>
+      <a href="tour-bali-wellness-rice-terraces.html" class="btn btn-ghost btn-sm">View trip</a>
+    </div>
+  </div>
+</div>
+<div class="ticket tour-card" data-card data-name="Amalfi Coast Honeymoon Positano, Italy" data-region="europe" data-style="honeymoon" data-budget="lux" data-duration="short" data-difficulty="easy" data-price="3980" data-rating="4.9">
+  <a href="tour-amalfi-coast-honeymoon.html" style="display:contents;">
+  <div class="media">
+    <img src="https://picsum.photos/seed/amalfi-coast-2/900/700" alt="Amalfi Coast Honeymoon" loading="lazy" width="900" height="560">
+    <div class="card-badges"><span class="badge badge-gold">Luxury</span></div>
+  </div>
+  </a>
+  <button class="wishlist-btn" style="position:absolute;margin-top:-234px;margin-left:calc(100% - 52px);" aria-pressed="false" aria-label="Save Amalfi Coast Honeymoon to wishlist">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6c-1.9-1.7-4.9-1.5-6.6.4L12 7.3l-2.2-2.3c-1.7-1.9-4.7-2.1-6.6-.4-2 1.8-2.1 5-.2 7L12 20l9-8.4c1.9-2 1.8-5.2-.2-7Z"/></svg>
+  </button>
+  <div class="body">
+    <div class="meta-row">
+      <span>6 days</span><span>&middot;</span><span>Positano, Italy</span>
+      <span class="rating">&#9733; 4.9 <span style="color:var(--muted);font-weight:400;">(87)</span></span>
+    </div>
+    <a href="tour-amalfi-coast-honeymoon.html"><h3>Amalfi Coast Honeymoon</h3></a>
+    <p class="summary">Cliffside suites, a private Capri crossing, and dinners timed to the sunset.</p>
+    <div class="foot">
+      <div class="price">$3,980 <span>per person</span></div>
+      <a href="tour-amalfi-coast-honeymoon.html" class="btn btn-ghost btn-sm">View trip</a>
+    </div>
+  </div>
+</div>
+<div class="ticket tour-card" data-card data-name="Serengeti Migration Safari Serengeti, Tanzania" data-region="africa" data-style="wildlife" data-budget="lux" data-duration="medium" data-difficulty="moderate" data-price="5600" data-rating="5.0">
+  <a href="tour-serengeti-migration-safari.html" style="display:contents;">
+  <div class="media">
+    <img src="https://picsum.photos/seed/serengeti-plain-2/900/700" alt="Serengeti Migration Safari" loading="lazy" width="900" height="560">
+    <div class="card-badges"><span class="badge badge-gold">Rare Availability</span></div>
+  </div>
+  </a>
+  <button class="wishlist-btn" style="position:absolute;margin-top:-234px;margin-left:calc(100% - 52px);" aria-pressed="false" aria-label="Save Serengeti Migration Safari to wishlist">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6c-1.9-1.7-4.9-1.5-6.6.4L12 7.3l-2.2-2.3c-1.7-1.9-4.7-2.1-6.6-.4-2 1.8-2.1 5-.2 7L12 20l9-8.4c1.9-2 1.8-5.2-.2-7Z"/></svg>
+  </button>
+  <div class="body">
+    <div class="meta-row">
+      <span>8 days</span><span>&middot;</span><span>Serengeti, Tanzania</span>
+      <span class="rating">&#9733; 5.0 <span style="color:var(--muted);font-weight:400;">(76)</span></span>
+    </div>
+    <a href="tour-serengeti-migration-safari.html"><h3>Serengeti Migration Safari</h3></a>
+    <p class="summary">Track the great migration from a tented camp with a dedicated safari guide.</p>
+    <div class="foot">
+      <div class="price">$5,600 <span>per person</span></div>
+      <a href="tour-serengeti-migration-safari.html" class="btn btn-ghost btn-sm">View trip</a>
+    </div>
+  </div>
+</div>
+  </div>
+
+  <div class="text-center" style="padding:60px 0;" data-empty-state hidden>
+    <h3>No tours match those filters</h3>
+    <p>Try loosening a filter, or describe the trip you're picturing and we'll build a custom option.</p>
+    <a href="inquiry.html" class="btn btn-secondary">Describe your ideal trip</a>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M2 14c4-3 8-3 12 0s8 3 12 0" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round"/>
+  <circle cx="6" cy="12.4" r="1.6" fill="currentColor"/>
+  <circle cx="22" cy="15.6" r="1.6" fill="currentColor"/>
+</svg> Meridian &amp; Co.</a>
+        <p>Independent trip design for travelers who'd rather go deep on fewer places than skim the surface of many.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Meridian on Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Meridian on X"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+          <a href="#" aria-label="Meridian on YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="m10 9.5 5 2.5-5 2.5Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="tours.html">Guided tours</a></li>
+          <li><a href="packages.html">Trip packages</a></li>
+          <li><a href="reviews.html">Traveler reviews</a></li>
+          <li><a href="blog.html">Journal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Meridian</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+          <li><a href="inquiry.html">Plan a custom trip</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="faq.html">Booking help</a></li>
+          <li><a href="legal-cancellation.html">Cancellations &amp; refunds</a></li>
+          <li><a href="legal-terms.html">Booking terms</a></li>
+          <li><a href="dashboard.html">Manage my trip</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Talk to us</h4>
+        <ul>
+          <li><a href="tel:+18005550142">+1 (800) 555-0142</a></li>
+          <li><a href="mailto:hello@meridianandco.com">hello@meridianandco.com</a></li>
+          <li>Mon–Fri, 8am–7pm ET</li>
+          <li>148 Harbor Row, Boston, MA</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Meridian &amp; Co. Travel LLC. All rights reserved.</span>
+      <span>
+        <a href="legal-privacy.html">Privacy</a> &nbsp;&middot;&nbsp;
+        <a href="legal-terms.html">Terms</a> &nbsp;&middot;&nbsp;
+        <a href="legal-cancellation.html">Cancellation policy</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

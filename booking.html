@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete Your Booking | Meridian &amp; Co.</title>
+<meta name="description" content="Complete your Meridian & Co. trip booking in a few guided steps.">
+<meta property="og:title" content="Complete Your Booking | Meridian &amp; Co.">
+<meta property="og:description" content="Complete your Meridian & Co. trip booking in a few guided steps.">
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="announce-bar">Free trip planning consultations this month — <a href="contact.html">book a call with a specialist</a></div>
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M2 14c4-3 8-3 12 0s8 3 12 0" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round"/>
+  <circle cx="6" cy="12.4" r="1.6" fill="currentColor"/>
+  <circle cx="22" cy="15.6" r="1.6" fill="currentColor"/>
+</svg> Meridian &amp; Co.</a>
+    <nav class="nav-primary" aria-label="Primary">
+      <a href="destinations.html">Destinations</a>
+      <a href="tours.html">Tours</a>
+      <a href="packages.html">Packages</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Search the site" onclick="window.location.href='tours.html'">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+      <a class="icon-btn" href="dashboard.html" aria-label="Saved trips and wishlist">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6c-1.9-1.7-4.9-1.5-6.6.4L12 7.3l-2.2-2.3c-1.7-1.9-4.7-2.1-6.6-.4-2 1.8-2.1 5-.2 7L12 20l9-8.4c1.9-2 1.8-5.2-.2-7Z"/></svg>
+      </a>
+      <a class="btn btn-secondary btn-sm" href="dashboard.html">Sign in</a>
+      <button class="icon-btn hamburger" aria-label="Open menu" aria-expanded="false" onclick="document.querySelector('.mobile-nav').classList.add('open');document.body.style.overflow='hidden'">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="mobile-nav" role="dialog" aria-modal="true" aria-label="Site menu">
+  <div class="mobile-nav-top">
+    <a href="index.html" class="logo" style="color:#fff"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M2 14c4-3 8-3 12 0s8 3 12 0" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round"/>
+  <circle cx="6" cy="12.4" r="1.6" fill="currentColor"/>
+  <circle cx="22" cy="15.6" r="1.6" fill="currentColor"/>
+</svg> Meridian</a>
+    <button class="close-btn" aria-label="Close menu">&times;</button>
+  </div>
+  <a href="destinations.html">Destinations</a>
+      <a href="tours.html">Tours</a>
+      <a href="packages.html">Packages</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+  <a href="dashboard.html">Sign in</a>
+</div>
+<main id="main">
+
+<div class="container" style="padding-top:36px;max-width:920px;">
+  <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><a href="tours.html">Tours</a><span>/</span><span>Booking</span></div>
+  <h1 style="margin-bottom:6px;">Complete your booking</h1>
+  <p id="booking-trip-name" style="margin-bottom:30px;">Loading your trip\u2026</p>
+
+  <div class="flex" style="gap:8px;margin-bottom:36px;flex-wrap:wrap;" aria-label="Booking progress">
+    <span class="badge badge-teal" data-step-pill="1">1. Travelers</span>
+    <span class="badge badge-muted" data-step-pill="2">2. Details</span>
+    <span class="badge badge-muted" data-step-pill="3">3. Review</span>
+    <span class="badge badge-muted" data-step-pill="4">4. Payment</span>
+    <span class="badge badge-muted" data-step-pill="5">5. Confirmation</span>
+  </div>
+
+  <form id="booking-form">
+    <div class="ticket" style="padding:30px;" data-step-panel="1">
+      <h2>Who's traveling?</h2>
+      <div class="field-row">
+        <div class="field"><label for="b-adults">Adults</label><input id="b-adults" type="number" min="1" value="2" required></div>
+        <div class="field"><label for="b-children">Children (under 12)</label><input id="b-children" type="number" min="0" value="0"></div>
+      </div>
+      <div class="field"><label for="b-date">Departure date</label><input id="b-date" type="date" required></div>
+      <div class="flex" style="justify-content:flex-end;"><button type="button" class="btn btn-primary" data-next>Continue</button></div>
+    </div>
+
+    <div class="ticket" style="padding:30px;display:none;" data-step-panel="2">
+      <h2>Primary traveler details</h2>
+      <div class="field-row">
+        <div class="field"><label for="b-name">Full name</label><input id="b-name" type="text" required><span class="error-msg">Enter the traveler's full name.</span></div>
+        <div class="field"><label for="b-email">Email</label><input id="b-email" type="email" required><span class="error-msg">Enter a valid email address.</span></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="b-phone">Phone</label><input id="b-phone" type="tel" required><span class="error-msg">Enter a phone number.</span></div>
+        <div class="field"><label for="b-passport">Passport country</label><input id="b-passport" type="text" placeholder="e.g. United States"></div>
+      </div>
+      <div class="field"><label for="b-requests">Special requests <span class="hint">(optional)</span></label><textarea id="b-requests" rows="3"></textarea></div>
+      <div class="flex" style="justify-content:space-between;"><button type="button" class="btn btn-ghost" data-back>Back</button><button type="button" class="btn btn-primary" data-next data-validate>Continue</button></div>
+    </div>
+
+    <div class="ticket" style="padding:30px;display:none;" data-step-panel="3">
+      <h2>Review your trip</h2>
+      <div id="booking-summary" style="font-size:.95rem;color:var(--muted);"></div>
+      <div class="field" style="margin-top:20px;">
+        <label><input type="checkbox" id="b-terms" required style="width:auto;margin-right:8px;"> I accept the booking terms and cancellation policy.</label>
+      </div>
+      <div class="flex" style="justify-content:space-between;"><button type="button" class="btn btn-ghost" data-back>Back</button><button type="button" class="btn btn-primary" data-next>Continue to payment</button></div>
+    </div>
+
+    <div class="ticket" style="padding:30px;display:none;" data-step-panel="4">
+      <h2>Payment</h2>
+      <p>This is a demo booking flow \u2014 no real payment is processed and no card details are stored.</p>
+      <div class="field-row">
+        <div class="field"><label for="b-card">Card number</label><input id="b-card" type="text" placeholder="4242 4242 4242 4242" required></div>
+        <div class="field"><label for="b-exp">Expiry</label><input id="b-exp" type="text" placeholder="MM/YY" required></div>
+      </div>
+      <div class="flex" style="justify-content:space-between;"><button type="button" class="btn btn-ghost" data-back>Back</button><button type="submit" class="btn btn-primary">Confirm booking</button></div>
+    </div>
+
+    <div style="display:none;text-align:center;padding:50px 20px;" data-step-panel="5">
+      <div class="badge badge-teal" style="margin-bottom:16px;">Booking confirmed</div>
+      <h2>You're all set</h2>
+      <p>A confirmation and full documents packet is on its way to your email.</p>
+      <p class="eyebrow" style="justify-content:center;">Booking reference</p>
+      <p style="font-family:var(--font-mono);font-size:1.3rem;" id="booking-ref"></p>
+      <a href="dashboard.html" class="btn btn-primary">View my trips</a>
+    </div>
+  </form>
+</div>
+
+<script>
+(function(){
+  const params = new URLSearchParams(window.location.search);
+  const tourId = params.get('tour') || '';
+  const tourNames = {'kyoto-culture-cuisine': 'Kyoto Culture & Cuisine — Kyoto, Japan', 'santorini-cyclades-sail': 'Santorini & the Cyclades Sail — Santorini, Greece', 'patagonia-trekking-expedition': 'Patagonia Trekking Expedition — Torres del Paine, Chile', 'marrakech-to-the-sahara': 'Marrakech to the Sahara — Marrakech, Morocco', 'banff-rockies-family-adventure': 'Banff Rockies Family Adventure — Banff, Canada', 'bali-wellness-rice-terraces': 'Bali Wellness & Rice Terraces — Ubud, Bali', 'amalfi-coast-honeymoon': 'Amalfi Coast Honeymoon — Positano, Italy', 'serengeti-migration-safari': 'Serengeti Migration Safari — Serengeti, Tanzania'};
+  document.getElementById('booking-trip-name').textContent = tourNames[tourId] || 'Custom Meridian trip';
+
+  const panels = document.querySelectorAll('[data-step-panel]');
+  const pills = document.querySelectorAll('[data-step-pill]');
+  let step = 1;
+  function show(n){
+    panels.forEach(p => p.style.display = (p.dataset.stepPanel == n) ? (n==5?'block':'') : 'none');
+    pills.forEach(p => {
+      p.classList.toggle('badge-teal', p.dataset.stepPill == n);
+      p.classList.toggle('badge-muted', p.dataset.stepPill != n);
+    });
+    step = n;
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+  document.querySelectorAll('[data-next]').forEach(btn => btn.addEventListener('click', () => {
+    if(btn.hasAttribute('data-validate')){
+      const panel = btn.closest('[data-step-panel]');
+      let ok = true;
+      panel.querySelectorAll('[required]').forEach(inp => {
+        if(!inp.value.trim()){ inp.closest('.field').classList.add('error'); ok = false; }
+        else inp.closest('.field').classList.remove('error');
+      });
+      if(!ok) return;
+    }
+    if(step === 2){
+      const adults = document.getElementById('b-adults').value;
+      const children = document.getElementById('b-children').value;
+      const date = document.getElementById('b-date').value || 'date to be confirmed';
+      const name = document.getElementById('b-name').value;
+      document.getElementById('booking-summary').innerHTML =
+        '<p><strong>Trip:</strong> ' + (tourNames[tourId] || 'Custom Meridian trip') + '</p>' +
+        '<p><strong>Departure:</strong> ' + date + '</p>' +
+        '<p><strong>Travelers:</strong> ' + adults + ' adult(s), ' + children + ' child(ren)</p>' +
+        '<p><strong>Lead traveler:</strong> ' + (name || '\u2014') + '</p>';
+    }
+    show(Math.min(4, step+1));
+  }));
+  document.querySelectorAll('[data-back]').forEach(btn => btn.addEventListener('click', () => show(Math.max(1, step-1))));
+
+  document.getElementById('booking-form').addEventListener('submit', e => {
+    e.preventDefault();
+    if(!document.getElementById('b-terms').checked){
+      showToast('Please accept the booking terms to continue.');
+      return;
+    }
+    document.getElementById('booking-ref').textContent = 'MRD-' + Math.random().toString(36).slice(2,8).toUpperCase();
+    show(5);
+  });
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M2 14c4-3 8-3 12 0s8 3 12 0" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round"/>
+  <circle cx="6" cy="12.4" r="1.6" fill="currentColor"/>
+  <circle cx="22" cy="15.6" r="1.6" fill="currentColor"/>
+</svg> Meridian &amp; Co.</a>
+        <p>Independent trip design for travelers who'd rather go deep on fewer places than skim the surface of many.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Meridian on Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Meridian on X"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+          <a href="#" aria-label="Meridian on YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="m10 9.5 5 2.5-5 2.5Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="tours.html">Guided tours</a></li>
+          <li><a href="packages.html">Trip packages</a></li>
+          <li><a href="reviews.html">Traveler reviews</a></li>
+          <li><a href="blog.html">Journal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Meridian</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+          <li><a href="inquiry.html">Plan a custom trip</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="faq.html">Booking help</a></li>
+          <li><a href="legal-cancellation.html">Cancellations &amp; refunds</a></li>
+          <li><a href="legal-terms.html">Booking terms</a></li>
+          <li><a href="dashboard.html">Manage my trip</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Talk to us</h4>
+        <ul>
+          <li><a href="tel:+18005550142">+1 (800) 555-0142</a></li>
+          <li><a href="mailto:hello@meridianandco.com">hello@meridianandco.com</a></li>
+          <li>Mon–Fri, 8am–7pm ET</li>
+          <li>148 Harbor Row, Boston, MA</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Meridian &amp; Co. Travel LLC. All rights reserved.</span>
+      <span>
+        <a href="legal-privacy.html">Privacy</a> &nbsp;&middot;&nbsp;
+        <a href="legal-terms.html">Terms</a> &nbsp;&middot;&nbsp;
+        <a href="legal-cancellation.html">Cancellation policy</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

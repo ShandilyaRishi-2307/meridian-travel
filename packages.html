@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curated Packages | Meridian &amp; Co.</title>
+<meta name="description" content="Bundled honeymoon, family, luxury, adventure, group, and budget travel packages, fully customizable.">
+<meta property="og:title" content="Curated Packages | Meridian &amp; Co.">
+<meta property="og:description" content="Bundled honeymoon, family, luxury, adventure, group, and budget travel packages, fully customizable.">
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="announce-bar">Free trip planning consultations this month — <a href="contact.html">book a call with a specialist</a></div>
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M2 14c4-3 8-3 12 0s8 3 12 0" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round"/>
+  <circle cx="6" cy="12.4" r="1.6" fill="currentColor"/>
+  <circle cx="22" cy="15.6" r="1.6" fill="currentColor"/>
+</svg> Meridian &amp; Co.</a>
+    <nav class="nav-primary" aria-label="Primary">
+      <a href="destinations.html">Destinations</a>
+      <a href="tours.html">Tours</a>
+      <a href="packages.html" class="active">Packages</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Search the site" onclick="window.location.href='tours.html'">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+      <a class="icon-btn" href="dashboard.html" aria-label="Saved trips and wishlist">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6c-1.9-1.7-4.9-1.5-6.6.4L12 7.3l-2.2-2.3c-1.7-1.9-4.7-2.1-6.6-.4-2 1.8-2.1 5-.2 7L12 20l9-8.4c1.9-2 1.8-5.2-.2-7Z"/></svg>
+      </a>
+      <a class="btn btn-secondary btn-sm" href="dashboard.html">Sign in</a>
+      <button class="icon-btn hamburger" aria-label="Open menu" aria-expanded="false" onclick="document.querySelector('.mobile-nav').classList.add('open');document.body.style.overflow='hidden'">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="mobile-nav" role="dialog" aria-modal="true" aria-label="Site menu">
+  <div class="mobile-nav-top">
+    <a href="index.html" class="logo" style="color:#fff"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M2 14c4-3 8-3 12 0s8 3 12 0" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round"/>
+  <circle cx="6" cy="12.4" r="1.6" fill="currentColor"/>
+  <circle cx="22" cy="15.6" r="1.6" fill="currentColor"/>
+</svg> Meridian</a>
+    <button class="close-btn" aria-label="Close menu">&times;</button>
+  </div>
+  <a href="destinations.html">Destinations</a>
+      <a href="tours.html">Tours</a>
+      <a href="packages.html">Packages</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+  <a href="dashboard.html">Sign in</a>
+</div>
+<main id="main">
+
+<div class="container" style="padding-top:36px;">
+  <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Packages</span></div>
+  <div class="section-head">
+    <p class="eyebrow">Bundled &amp; ready to adapt</p>
+    <h1>Curated packages</h1>
+    <p>Pre-built bundles across honeymoon, family, luxury, adventure, group, and budget travel. Every package can be adjusted through a quick inquiry \u2014 nothing here is fixed in stone.</p>
+  </div>
+
+  <div class="filter-bar" data-filter-root>
+    <div class="filter-chip-select">
+      <label for="p-cat" class="visually-hidden">Category</label>
+      <select id="p-cat" data-filter-key="cat">
+        <option value="">All categories</option>
+        <option value="honeymoon">Honeymoon</option>
+        <option value="family">Family</option>
+        <option value="luxury">Luxury</option>
+        <option value="adventure">Adventure</option>
+        <option value="group">Group</option>
+        <option value="budget">Budget</option>
+      </select>
+    </div>
+    <button type="button" class="btn btn-ghost btn-sm" data-clear-filters style="display:none;">Clear all</button>
+  </div>
+  <div class="active-filters" data-active-filters></div>
+  <div class="results-row"><span class="results-count" data-results-count>6 results</span></div>
+
+  <div class="grid grid-3" data-card-grid>
+    <div class="ticket dest-card" data-card data-name="Honeymoon in Amalfi & Capri" data-cat="honeymoon">
+  <div class="media">
+    <img src="https://picsum.photos/seed/amalfi-coast-1/900/600" alt="Honeymoon in Amalfi & Capri" loading="lazy" width="900" height="600">
+    <span class="price-chip">$4,890 total</span>
+    <div class="card-badges"><span class="badge badge-gold">Honeymoon</span></div>
+  </div>
+  <div class="body">
+    <div class="loc">8 days &middot; per couple/traveler pricing varies</div>
+    <h3>Honeymoon in Amalfi & Capri</h3>
+    <ul style="color:var(--muted);font-size:.87rem;line-height:1.9;list-style:none;padding:0;margin-bottom:14px;">
+      <li>&#8226; Cliffside suite with sea view</li><li>&#8226; Private Capri boat day</li><li>&#8226; Couples' welcome dinner</li>
+    </ul>
+    <a href="inquiry.html" class="btn btn-secondary btn-sm">Customize this package</a>
+  </div>
+</div>
+<div class="ticket dest-card" data-card data-name="Family Rockies Explorer" data-cat="family">
+  <div class="media">
+    <img src="https://picsum.photos/seed/banff-lake-1/900/600" alt="Family Rockies Explorer" loading="lazy" width="900" height="600">
+    <span class="price-chip">$3,120 total</span>
+    <div class="card-badges"><span class="badge badge-gold">Family</span></div>
+  </div>
+  <div class="body">
+    <div class="loc">7 days &middot; per couple/traveler pricing varies</div>
+    <h3>Family Rockies Explorer</h3>
+    <ul style="color:var(--muted);font-size:.87rem;line-height:1.9;list-style:none;padding:0;margin-bottom:14px;">
+      <li>&#8226; Connecting family rooms</li><li>&#8226; Kid-friendly wildlife safari</li><li>&#8226; All park entry fees</li>
+    </ul>
+    <a href="inquiry.html" class="btn btn-secondary btn-sm">Customize this package</a>
+  </div>
+</div>
+<div class="ticket dest-card" data-card data-name="Sahara Luxury Escape" data-cat="luxury">
+  <div class="media">
+    <img src="https://picsum.photos/seed/marrakech-souk-1/900/600" alt="Sahara Luxury Escape" loading="lazy" width="900" height="600">
+    <span class="price-chip">$3,650 total</span>
+    <div class="card-badges"><span class="badge badge-gold">Luxury</span></div>
+  </div>
+  <div class="body">
+    <div class="loc">6 days &middot; per couple/traveler pricing varies</div>
+    <h3>Sahara Luxury Escape</h3>
+    <ul style="color:var(--muted);font-size:.87rem;line-height:1.9;list-style:none;padding:0;margin-bottom:14px;">
+      <li>&#8226; Riad suite in the medina</li><li>&#8226; Private desert camp</li><li>&#8226; Hot-air balloon sunrise</li>
+    </ul>
+    <a href="inquiry.html" class="btn btn-secondary btn-sm">Customize this package</a>
+  </div>
+</div>
+<div class="ticket dest-card" data-card data-name="Budget Bali Getaway" data-cat="budget">
+  <div class="media">
+    <img src="https://picsum.photos/seed/bali-terrace-1/900/600" alt="Budget Bali Getaway" loading="lazy" width="900" height="600">
+    <span class="price-chip">$1,480 total</span>
+    <div class="card-badges"><span class="badge badge-gold">Budget</span></div>
+  </div>
+  <div class="body">
+    <div class="loc">6 days &middot; per couple/traveler pricing varies</div>
+    <h3>Budget Bali Getaway</h3>
+    <ul style="color:var(--muted);font-size:.87rem;line-height:1.9;list-style:none;padding:0;margin-bottom:14px;">
+      <li>&#8226; Boutique guesthouse stay</li><li>&#8226; Rice-terrace guided trek</li><li>&#8226; Airport transfers</li>
+    </ul>
+    <a href="inquiry.html" class="btn btn-secondary btn-sm">Customize this package</a>
+  </div>
+</div>
+<div class="ticket dest-card" data-card data-name="Adventure Patagonia Basecamp" data-cat="adventure">
+  <div class="media">
+    <img src="https://picsum.photos/seed/patagonia-peaks-1/900/600" alt="Adventure Patagonia Basecamp" loading="lazy" width="900" height="600">
+    <span class="price-chip">$3,990 total</span>
+    <div class="card-badges"><span class="badge badge-gold">Adventure</span></div>
+  </div>
+  <div class="body">
+    <div class="loc">9 days &middot; per couple/traveler pricing varies</div>
+    <h3>Adventure Patagonia Basecamp</h3>
+    <ul style="color:var(--muted);font-size:.87rem;line-height:1.9;list-style:none;padding:0;margin-bottom:14px;">
+      <li>&#8226; Refugio + hotel mix</li><li>&#8226; Guided W-Trek days 1\u20134</li><li>&#8226; Gear rental included</li>
+    </ul>
+    <a href="inquiry.html" class="btn btn-secondary btn-sm">Customize this package</a>
+  </div>
+</div>
+<div class="ticket dest-card" data-card data-name="Grand Group Safari" data-cat="group">
+  <div class="media">
+    <img src="https://picsum.photos/seed/serengeti-plain-1/900/600" alt="Grand Group Safari" loading="lazy" width="900" height="600">
+    <span class="price-chip">$4,750 total</span>
+    <div class="card-badges"><span class="badge badge-gold">Group</span></div>
+  </div>
+  <div class="body">
+    <div class="loc">8 days &middot; per couple/traveler pricing varies</div>
+    <h3>Grand Group Safari</h3>
+    <ul style="color:var(--muted);font-size:.87rem;line-height:1.9;list-style:none;padding:0;margin-bottom:14px;">
+      <li>&#8226; Small-group tented camp</li><li>&#8226; Daily game drives</li><li>&#8226; Maasai village visit</li>
+    </ul>
+    <a href="inquiry.html" class="btn btn-secondary btn-sm">Customize this package</a>
+  </div>
+</div>
+  </div>
+  <div class="text-center" style="padding:60px 0;" data-empty-state hidden>
+    <h3>No packages in that category yet</h3>
+    <a href="inquiry.html" class="btn btn-secondary">Ask us to build one</a>
+  </div>
+</div>
+
+<section class="section section--sand" style="margin-top:60px;">
+  <div class="container">
+    <div class="section-head section-head--center"><p class="eyebrow">Packages FAQ</p><h2>What's usually included</h2></div>
+    <div class="grid grid-2" style="max-width:900px;margin:0 auto;">
+      <div class="benefit-card"><h3 style="font-size:1rem;">What's covered</h3><p>Accommodation, listed activities, and transfers noted in each package's inclusions.</p></div>
+      <div class="benefit-card"><h3 style="font-size:1rem;">What's not</h3><p>International flights, travel insurance, and personal expenses, unless a package says otherwise.</p></div>
+      <div class="benefit-card"><h3 style="font-size:1rem;">Can I customize?</h3><p>Yes \u2014 every package is a starting point. Submit an inquiry and a specialist will adjust it.</p></div>
+      <div class="benefit-card"><h3 style="font-size:1rem;">Group pricing</h3><p>Group packages are priced per person and typically drop further past six travelers.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M2 14c4-3 8-3 12 0s8 3 12 0" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round"/>
+  <circle cx="6" cy="12.4" r="1.6" fill="currentColor"/>
+  <circle cx="22" cy="15.6" r="1.6" fill="currentColor"/>
+</svg> Meridian &amp; Co.</a>
+        <p>Independent trip design for travelers who'd rather go deep on fewer places than skim the surface of many.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Meridian on Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Meridian on X"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+          <a href="#" aria-label="Meridian on YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="m10 9.5 5 2.5-5 2.5Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="tours.html">Guided tours</a></li>
+          <li><a href="packages.html">Trip packages</a></li>
+          <li><a href="reviews.html">Traveler reviews</a></li>
+          <li><a href="blog.html">Journal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Meridian</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+          <li><a href="inquiry.html">Plan a custom trip</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="faq.html">Booking help</a></li>
+          <li><a href="legal-cancellation.html">Cancellations &amp; refunds</a></li>
+          <li><a href="legal-terms.html">Booking terms</a></li>
+          <li><a href="dashboard.html">Manage my trip</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Talk to us</h4>
+        <ul>
+          <li><a href="tel:+18005550142">+1 (800) 555-0142</a></li>
+          <li><a href="mailto:hello@meridianandco.com">hello@meridianandco.com</a></li>
+          <li>Mon–Fri, 8am–7pm ET</li>
+          <li>148 Harbor Row, Boston, MA</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Meridian &amp; Co. Travel LLC. All rights reserved.</span>
+      <span>
+        <a href="legal-privacy.html">Privacy</a> &nbsp;&middot;&nbsp;
+        <a href="legal-terms.html">Terms</a> &nbsp;&middot;&nbsp;
+        <a href="legal-cancellation.html">Cancellation policy</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
